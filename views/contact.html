@@ -1,0 +1,46 @@
+<section class="page-header" ng-controller="ContactController as contactCtrl">
+    <div class="container">
+        <h1>Contact MentorHub</h1>
+        <p class="lead">Have questions? Reach out and we’ll help you find the right course or support option.</p>
+    </div>
+</section>
+
+<section class="contact-page" ng-controller="ContactController as contactCtrl">
+    <div class="container contact-grid">
+        <div class="card contact-card">
+            <h2>Get in touch</h2>
+            <p>Our team is ready to answer your questions about training programs, enrollment, and certification.</p>
+            <ul>
+                <li><strong>Email:</strong> support@mentorhub-example.com</li>
+                <li><strong>Phone:</strong> +1 (555) 123-4567</li>
+                <li><strong>Location:</strong> 123 Learning Lane, Cityville</li>
+            </ul>
+        </div>
+
+        <div class="card contact-card">
+            <h2>Send a message</h2>
+            <form class="contact-form" name="contactForm" ng-submit="contactCtrl.sendMessage()" novalidate>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input id="name" class="form-control" type="text" placeholder="Your name" ng-model="contactCtrl.form.name" required />
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input id="email" class="form-control" type="email" placeholder="Your email" ng-model="contactCtrl.form.email" required />
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" class="form-control" rows="5" placeholder="How can we help?" ng-model="contactCtrl.form.message" required></textarea>
+                </div>
+                <div class="form-actions">
+                    <button class="btn" type="submit" ng-disabled="contactForm.$invalid || contactCtrl.submitting">
+                        <span ng-if="!contactCtrl.submitting">Send Message</span>
+                        <span ng-if="contactCtrl.submitting">Sending...</span>
+                    </button>
+                </div>
+                <p class="success" ng-if="contactCtrl.submitted">{{ contactCtrl.successMessage }}</p>
+                <p class="error" ng-if="contactCtrl.errorMessage">{{ contactCtrl.errorMessage }}</p>
+            </form>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,62 @@
+    <section class="hero" ng-controller="HomeController as homeCtrl">
+    <div class="container hero-inner">
+        <div class="hero-content">
+            <h1>Welcome to MentorHub</h1>
+            <p class="lead">{{ homeCtrl.currentMessage }}</p>
+            <p>
+                <a class="btn" href="#/courses">Browse Courses</a>
+                <a class="btn ghost" href="#/contact">Contact Us</a>
+            </p>
+        </div>
+        <div class="hero-image">
+            <img src="i1.jpg" alt="MentorHub Learning" />
+        </div>
+    </div>
+</section>
+
+<section class="features">
+    <div class="container">
+        <h2>What we offer</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Hands-on Training</h3>
+                <p>Learn by doing with real projects and mentors.</p>
+            </div>
+            <div class="card">
+                <h3>Certified Courses</h3>
+                <p>Earn certificates recognized by industry partners.</p>
+            </div>
+            <div class="card">
+                <h3>Career Support</h3>
+                <p>Get help with placements and interviews.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="signup-cta">
+    <div class="container">
+        <h2>Ready to get started?</h2>
+        <p>Sign up for updates and new course launches.</p>
+        <form class="signup-form" action="#/contact">
+            <input type="email" placeholder="Your email" required />
+            <button class="btn" type="submit">Notify Me</button>
+        </form>
+    </div>
+</section>
+
+<section class="image-gallery">
+    <div class="container">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <figure class="gallery-item">
+                <img src="i3.jpg" alt="Gallery image 2" class="gallery-img" />
+                <figcaption>Hands-on labs and projects</figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="i4.webp" alt="Gallery image 3" class="gallery-img" />
+                <figcaption>Mentor sessions and workshops</figcaption>
+            </figure>
+        </div>
+    </div>
+</section>

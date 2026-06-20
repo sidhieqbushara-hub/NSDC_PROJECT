@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Web Development",
+    "description": "Learn HTML, CSS, JavaScript, and modern frameworks to build real web applications.",
+    "duration": "12 weeks",
+    "level": "Beginner"
+  },
+  {
+    "title": "Data Science",
+    "description": "Master data analytics, visualization, and machine learning using Python and real projects.",
+    "duration": "14 weeks",
+    "level": "Intermediate"
+  },
+  {
+    "title": "Cloud Engineering",
+    "description": "Build cloud-native solutions, deploy infrastructure, and learn AWS/Azure fundamentals.",
+    "duration": "10 weeks",
+    "level": "Intermediate"
+  },
+  {
+    "title": "Digital Marketing",
+    "description": "Gain practical skills in SEO, social media, content strategy, and campaign analytics.",
+    "duration": "8 weeks",
+    "level": "Beginner"
+  }
+]

@@ -1,0 +1,38 @@
+<section class="page-header" ng-controller="CourseController as courseCtrl">
+    <div class="container">
+        <h1>Our Courses</h1>
+        <p class="lead">Explore industry-focused programs designed to help you build job-ready skills and earn certifications.</p>
+    </div>
+</section>
+
+<section class="courses-list" ng-controller="CourseController as courseCtrl">
+    <div class="container">
+        <div class="search-row">
+            <input class="form-control" type="search" ng-model="courseCtrl.searchText" placeholder="Search courses by title or level" />
+        </div>
+
+        <div class="status-messages">
+            <p class="loading" ng-if="courseCtrl.loading">Loading courses...</p>
+            <p class="error" ng-if="!courseCtrl.loading && courseCtrl.error">{{ courseCtrl.error }}</p>
+            <p class="empty" ng-if="!courseCtrl.loading && !courseCtrl.error && courseCtrl.courses.length === 0">No courses found.</p>
+        </div>
+
+        <div class="grid" ng-if="!courseCtrl.loading && !courseCtrl.error">
+            <div class="card" ng-repeat="course in courseCtrl.courses | filter:courseCtrl.searchText | orderBy:'title'">
+                <h3>{{ course.title }}</h3>
+                <p>{{ course.description }}</p>
+                <p><strong>Duration:</strong> {{ course.duration }}</p>
+                <p><strong>Level:</strong> {{ course.level }}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="course-details">
+    <div class="container">
+        <h2>How it works</h2>
+        <p>Each course includes guided lessons, hands-on assignments, mentorship support, and a final capstone project to showcase your skills.</p>
+        <p>Ready to start? Reach out through the contact page to request course details and enrollment information.</p>
+        <a class="btn" href="#/contact">Contact Us</a>
+    </div>
+</section>
